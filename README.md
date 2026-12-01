@@ -298,5 +298,9 @@ class Solution:
 
 
 | 29 Nov 2026 | LeetCode 18 | 4Sum | Python | Sorting + Two Pointers |
+Date	Platform	Problem	Topic	Language
+01 Dec 2026	LeetCode	#542 – 01 Matrix	BFS, Matrix	Python
+
+
 
 
