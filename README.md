@@ -301,6 +301,13 @@ class Solution:
 Date	Platform	Problem	Topic	Language
 01 Dec 2026	LeetCode	#542 – 01 Matrix	BFS, Matrix	Python
 
+### Day - 3 | LeetCode 16: 3Sum Closest
+- Language: C
+- Approach: Sorting + Two Pointers
+- Time Complexity: O(n²)
+- Space Complexity: Depends on sorting implementation
+- Learned: qsort(), Two Pointers, Absolute Difference.
+
 
 
 
