@@ -308,6 +308,12 @@ Date	Platform	Problem	Topic	Language
 - Space Complexity: Depends on sorting implementation
 - Learned: qsort(), Two Pointers, Absolute Difference.
 
+### Day 04 - December 2026
+- **Problem:** 223. Rectangle Area
+- **Language:** Python
+- **Concepts:** Coordinate Geometry, Overlapping Rectangles
+- **Key Learning:** Calculating the common area between two rectangles.
+- **Status:** Solved ✅
 
 
 
