@@ -316,4 +316,10 @@ Date	Platform	Problem	Topic	Language
 - **Status:** Solved ✅
 
 
+Worked on ScamShield AI.
+- Connected React frontend with FastAPI backend.
+- Integrated text scanning API.
+- Implemented suspicious keyword detection.
+- Added High, Medium and Low risk results.
+- Tested backend API successfully.
 
